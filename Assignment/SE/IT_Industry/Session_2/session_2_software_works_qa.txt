@@ -1,0 +1,65 @@
+SESSION 2: HOW SOFTWARE WORKS
+App Name: TiffinTrail – Tiffin Booking App
+
+QUESTION 1:
+Create a Draw.io diagram saved as 'tiffin_layers.drawio' with three stacked boxes labelled UI, Business Logic and Database, and place three components of your tiffin app inside each.
+
+ANSWER 1:
+Create a new diagram in Draw.io and save it on Device as tiffin_layers.drawio.
+Page 1 name: Architecture Layers
+
+UI
+1. Home/Menu Screen
+2. Tiffin Booking Screen
+3. Order Tracking Screen
+
+Business Logic
+1. Check meal availability and delivery slots
+2. Calculate the order price and extra-item charges
+3. Confirm orders and update order status
+
+Database
+1. Customers Table
+2. Tiffin_Menu Table
+3. Orders Table
+
+QUESTION 2:
+Add a second page named 'Platforms' to 'tiffin_layers.drawio' with three boxes: Desktop app, Web app and Mobile app. Each box must contain one different tiffin screen and where it runs.
+
+ANSWER 2:
+Add a second page and name it Platforms. Create these three boxes:
+
+Desktop app
+Screen: Kitchen Management Screen
+Runs on: A laptop or desktop computer.
+
+Web app
+Screen: Online Tiffin Menu Screen
+Runs on: A web browser such as Chrome or Edge.
+
+Mobile app
+Screen: Order Tracking Screen
+Runs on: A smartphone.
+
+QUESTION 3:
+Add a third page named 'Order Flow' that draws 'place a tiffin order' as at least six numbered arrows between Browser, Backend and Database, covering the request going in and the response coming back. Label every arrow with the data it carries.
+
+ANSWER 3:
+Add a third page and name it Order Flow. Draw three boxes: Browser, Backend and Database. Connect them using these six numbered arrows:
+
+1. Browser -> Backend: Send customer ID, selected meal, quantity and delivery address.
+2. Backend -> Database: Check meal availability and requested delivery slot.
+3. Database -> Backend: Return available meal details, price and slot status.
+4. Backend -> Database: Save the confirmed order, quantity and payment status.
+5. Database -> Backend: Return order ID and saved order confirmation.
+6. Backend -> Browser: Send order confirmation, total amount and expected delivery time.
+
+QUESTION 4:
+Finish the diagram by dragging each box on 'Order Flow' a little to check that every arrow stays attached to it, then export that page as 'tiffin_order_flow.png' and submit it together with 'tiffin_layers.drawio'.
+
+ANSWER 4:
+On the Order Flow page, move each box slightly and check that all six arrows remain connected to the correct boxes. If an arrow becomes disconnected, reconnect it to the box. Then select File > Export as > PNG, export the Order Flow page, and save it as tiffin_order_flow.png.
+
+FILES TO SUBMIT:
+1. tiffin_layers.drawio
+2. TiffinTrail Order Flow Infographic.png

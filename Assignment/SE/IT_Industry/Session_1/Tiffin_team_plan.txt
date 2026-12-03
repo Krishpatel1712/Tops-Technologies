@@ -1,0 +1,56 @@
+Session 1 - Welcome to the IT WorldExplain careers in IT (developer, tester, designer, data analyst, AI engineer).Discuss product vs service companies; real-world examples (Google, Zoho, TCS).Overview of how teams collaborate using GitHub, Slack, Jira.Trainer Demo: Show an open-source GitHub project (e.g., “Awesome-Java”) and walk through contributors’ roles.AI Tool Tip: Ask ChatGPT to list top emerging tech jobs (to discuss in class).
+
+
+Tasks
+
+1.   Create a text file named 'tiffin_team_plan.txt' that starts with an app name you invent for a tiffin-booking app,       followed by ten lines: two tasks for each of the five roles from class (developer, tester, designer, data analyst, AI     engineer). Write each line as 'Role: task' and make every task specific to tiffins, such as a meal menu or a delivery slot.      Constraint: Write all ten tasks in your own words, and no two lines may start with the same verb.
+
+Tiffin Team Plan
+
+App Name: TiffinTrail
+
+Team Tasks
+
+	• Developer: Build a weekly meal-menu page where customers can choose breakfast, lunch, or dinner tiffins.
+	• Developer: Connect the booking form to a database that stores each customer's selected delivery slot.
+	• Tester: Check that customers cannot book a delivery slot that is already full.
+	• Tester: Verify that the order total updates correctly when users add extra rotis or a dessert.
+	• Designer: Sketch a clear menu screen showing meal photos, prices, and vegetarian labels.
+	• Designer: Choose readable colours and buttons that make the Sunday special easy to find.
+	• Data Analyst: Compare weekly orders to identify which tiffin meals customers prefer most.
+	• Data Analyst: Measure delivery-time records to find the busiest time slots in each area.
+	• AI Engineer: Train a meal-recommendation model using customers' past tiffin orders.
+	• AI Engineer: Generate a suggested portion size from a customer's meal preferences and order history.
+
+
+2. Ask ChatGPT for the five top emerging tech jobs in India, paste its answer into 'tiffin_team_plan.txt' under the heading 'Emerging jobs', then add a sixth member to your tiffin team by choosing one of those jobs and writing one task that person does for the app. Hint: Ask ChatGPT to give each job as one short line, so the answer is easy to paste. Constraint: The sixth role must differ from the five roles already in the file.
+
+Emerging jobs
+
+	•AI/ machine learning engineer – builds intelligent systems that learn from data.
+	•Cybersecurity analyst – protects applications, networks, and information from attacks.
+	•Cloud engineer – designs and maintains services hosted on cloud platforms.
+	•Data engineer – builds systems that collect, organise, and prepare data for analysis.
+	•Blockchain developer – creates secure applications and smart contracts using blockchain.
+
+Sixth team member — Cloud Engineer: Configure a cloud server to host the TiffinTrail menu and keep Sunday special bookings available to customers.
+
+
+3.   Add a table to 'tiffin_team_plan.txt' with the columns Factor, Zoho (product company), TCS (service company) and Your tiffin app, and exactly three rows: Who pays them, What they sell or deliver, and A typical work item. Hint: Draw the table with | and - characters, and view the file in a monospaced font so the columns line up. Constraint: Use your own words and no revenue figures or employee counts.
+
+Product vs Service Company Comparison
+
+| Factor                  | Zoho (product company)                     | TCS (service company)                      | Your tiffin app                         |
+|-------------------------|--------------------------------------------|--------------------------------------------|-----------------------------------------|
+| Who pays them           | Businesses and individuals buying Zoho apps.| Companies that hire TCS for IT services.   | Customers who order tiffin meals.       |
+| What they sell or deliver | Ready-made software products and apps.   | Software development and IT services.     | Fresh homemade meals delivered to customers. |
+| A typical work item     | Improve a feature in Zoho's email software. | Develop a website for a client company.   | Add a Sunday special menu with delivery slots. |
+
+
+4. Finish 'tiffin_team_plan.txt' by adding a section named 'Team tools' with exactly three lines, one each for GitHub, Slack and Jira, stating the exact action your team does in that tool while building the feature 'Sunday special menu'. Then save the file and submit it. Constraint: Each line must use a different action verb.
+
+Team tools
+
+GitHub: Commit the Sunday special menu code and push the update to the shared repository.
+Slack: Announce the Sunday special menu details and notify the team about the completed feature.
+Jira: Track the Sunday special menu task by moving its issue to the Done column after review.

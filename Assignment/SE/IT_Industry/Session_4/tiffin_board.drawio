@@ -1,0 +1,220 @@
+<mxfile host="Electron" agent="ChatGPT" pages="4">
+  <diagram id="kanban" name="Kanban Board">
+    <mxGraphModel dx="1493" dy="907" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F4E78;fontColor=#FFFFFF;fontStyle=1;fontSize=20;align=center;verticalAlign=middle;strokeColor=#163A5A;" value="TiffinTrail – Kanban Board" vertex="1">
+          <mxGeometry height="75" width="1460" x="70" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="todoH" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F4E78;fontColor=#FFFFFF;fontStyle=1;fontSize=20;align=center;verticalAlign=middle;strokeColor=#163A5A;" value="TO DO (5)" vertex="1">
+          <mxGeometry height="55" width="420" x="70" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="progH" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F4E78;fontColor=#FFFFFF;fontStyle=1;fontSize=20;align=center;verticalAlign=middle;strokeColor=#163A5A;" value="IN PROGRESS (2)" vertex="1">
+          <mxGeometry height="55" width="420" x="590" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="doneH" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F4E78;fontColor=#FFFFFF;fontStyle=1;fontSize=20;align=center;verticalAlign=middle;strokeColor=#163A5A;" value="DONE (1)" vertex="1">
+          <mxGeometry height="55" width="420" x="1080" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=14;align=left;verticalAlign=middle;spacing=10;" value="&lt;b&gt;1.&lt;/b&gt; As a customer, I want to view the daily tiffin menu so that I can choose my favourite meal." vertex="1">
+          <mxGeometry height="100" width="420" x="70" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=14;align=left;verticalAlign=middle;spacing=10;" value="&lt;b&gt;2.&lt;/b&gt; As a customer, I want to filter meals by price so that I can find tiffins within my budget." vertex="1">
+          <mxGeometry height="100" width="420" x="70" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=14;align=left;verticalAlign=middle;spacing=10;" value="&lt;b&gt;3.&lt;/b&gt; As a customer, I want to schedule a delivery slot so that I can receive my food at the right time." vertex="1">
+          <mxGeometry height="100" width="420" x="70" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=14;align=left;verticalAlign=middle;spacing=10;" value="&lt;b&gt;4.&lt;/b&gt; As a customer, I want to save my delivery address so that I do not need to enter it every time." vertex="1">
+          <mxGeometry height="100" width="420" x="70" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="s5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=14;align=left;verticalAlign=middle;spacing=10;" value="&lt;b&gt;5.&lt;/b&gt; As a customer, I want to give meal ratings so that other customers can read my feedback." vertex="1">
+          <mxGeometry height="100" width="420" x="70" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="s6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=14;align=left;verticalAlign=middle;spacing=10;" value="&lt;b&gt;6.&lt;/b&gt; As a customer, I want to book a tiffin online so that I can order food without visiting the kitchen." vertex="1">
+          <mxGeometry height="100" width="420" x="600" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="s7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=14;align=left;verticalAlign=middle;spacing=10;" value="&lt;b&gt;7.&lt;/b&gt; As a customer, I want to track my order so that I know when my tiffin will arrive." vertex="1">
+          <mxGeometry height="100" width="420" x="600" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="s8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=14;align=left;verticalAlign=middle;spacing=10;" value="&lt;b&gt;8.&lt;/b&gt; As a customer, I want to register an account so that I can securely manage my tiffin bookings." vertex="1">
+          <mxGeometry height="100" width="420" x="1080" y="200" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="sdlc" name="SDLC Map">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="TiffinTrail – SDLC Map" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F4E78;fontColor=#FFFFFF;fontStyle=1;fontSize=20;align=center;verticalAlign=middle;strokeColor=#163A5A;" vertex="1" parent="1">
+          <mxGeometry x="70" y="35" width="1460" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="story" value="Selected user story: As a customer, I want to book a tiffin online so that I can order food without visiting the kitchen." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=16;fontStyle=1;align=center;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="170" y="140" width="1260" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" value="&lt;b&gt;1. REQUIREMENT&lt;/b&gt;&lt;br&gt;&lt;br&gt;Collect customer requirements for selecting meals, entering quantity and choosing delivery slots." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=14;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="70" y="340" width="420" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" value="&lt;b&gt;2. DESIGN&lt;/b&gt;&lt;br&gt;&lt;br&gt;Create a booking form with meal selection, quantity options and delivery time selection." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=14;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="580" y="340" width="420" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" value="&lt;b&gt;3. DEVELOPMENT&lt;/b&gt;&lt;br&gt;&lt;br&gt;Develop the tiffin booking form and connect it with the backend database." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=14;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="340" width="420" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" value="&lt;b&gt;4. TESTING&lt;/b&gt;&lt;br&gt;&lt;br&gt;Test meal selection, order quantity, price calculation and delivery slot validation." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=14;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="600" width="420" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" value="&lt;b&gt;5. DEPLOYMENT&lt;/b&gt;&lt;br&gt;&lt;br&gt;Publish the completed tiffin booking feature on the TiffinTrail application." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=14;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="580" y="600" width="420" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="p6" value="&lt;b&gt;6. MAINTENANCE&lt;/b&gt;&lt;br&gt;&lt;br&gt;Fix booking errors and update the booking feature when customer requirements change." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=14;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="70" y="600" width="420" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#555555;" edge="1" parent="1" source="p1" target="p2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#555555;" edge="1" parent="1" source="p2" target="p3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#555555;" edge="1" parent="1" source="p3" target="p4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#555555;" edge="1" parent="1" source="p4" target="p5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#555555;" edge="1" parent="1" source="p5" target="p6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="method" name="Method Choice">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="TiffinTrail – Method Choice" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F4E78;fontColor=#FFFFFF;fontStyle=1;fontSize=20;align=center;verticalAlign=middle;strokeColor=#163A5A;" vertex="1" parent="1">
+          <mxGeometry x="60" y="25" width="1480" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="wh" value="A. WATERFALL MODEL – Six phases in sequence" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F4E78;fontColor=#FFFFFF;fontStyle=1;fontSize=20;align=center;verticalAlign=middle;strokeColor=#163A5A;" vertex="1" parent="1">
+          <mxGeometry x="60" y="115" width="1480" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="w1" value="&lt;b&gt;1. REQUIREMENT&lt;/b&gt;&lt;br&gt;&lt;br&gt;Collect all eight tiffin app user stories." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=14;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="60" y="205" width="220" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="we1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="w2" value="&lt;b&gt;2. DESIGN&lt;/b&gt;&lt;br&gt;&lt;br&gt;Prepare the application layout and database structure." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=14;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="310" y="205" width="220" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="we2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="w3" value="&lt;b&gt;3. DEVELOPMENT&lt;/b&gt;&lt;br&gt;&lt;br&gt;Develop all eight app features." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=14;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="560" y="205" width="220" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="we3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="w4" value="&lt;b&gt;4. TESTING&lt;/b&gt;&lt;br&gt;&lt;br&gt;Test all features and fix errors." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=14;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="810" y="205" width="220" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="we4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="w5" value="&lt;b&gt;5. DEPLOYMENT&lt;/b&gt;&lt;br&gt;&lt;br&gt;Launch the TiffinTrail application." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=14;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="205" width="220" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="we5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="w6" value="&lt;b&gt;6. MAINTENANCE&lt;/b&gt;&lt;br&gt;&lt;br&gt;Update the application and fix future issues." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=14;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="1310" y="205" width="220" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="ah" value="B. AGILE MODEL – Three one-week sprints" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F4E78;fontColor=#FFFFFF;fontStyle=1;fontSize=20;align=center;verticalAlign=middle;strokeColor=#163A5A;" vertex="1" parent="1">
+          <mxGeometry x="60" y="420" width="1480" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="sp1" value="&lt;b&gt;SPRINT 1 – WEEK 1&lt;/b&gt;&lt;br&gt;&lt;br&gt;1. View Daily Tiffin Menu&lt;br&gt;2. Filter Meals by Price&lt;br&gt;3. Register Customer Account&lt;br&gt;&lt;br&gt;&lt;i&gt;Planning • Development • Testing • Review&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=14;align=left;verticalAlign=top;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="60" y="510" width="450" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="sp2" value="&lt;b&gt;SPRINT 2 – WEEK 2&lt;/b&gt;&lt;br&gt;&lt;br&gt;4. Schedule Delivery Slot&lt;br&gt;5. Save Delivery Address&lt;br&gt;6. Book Tiffin Online&lt;br&gt;&lt;br&gt;&lt;i&gt;Planning • Development • Testing • Review&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=14;align=left;verticalAlign=top;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="565" y="510" width="450" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="sp3" value="&lt;b&gt;SPRINT 3 – WEEK 3&lt;/b&gt;&lt;br&gt;&lt;br&gt;7. Track Tiffin Order&lt;br&gt;8. Give Meal Ratings&lt;br&gt;&lt;br&gt;&lt;i&gt;Planning • Development • Testing • Review&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=14;align=left;verticalAlign=top;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="1070" y="510" width="450" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="spe1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="spe2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="we1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#555555;" edge="1" parent="1" source="w1" target="w2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="we2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#555555;" edge="1" parent="1" source="w2" target="w3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="we3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#555555;" edge="1" parent="1" source="w3" target="w4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="we4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#555555;" edge="1" parent="1" source="w4" target="w5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="we5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#555555;" edge="1" parent="1" source="w5" target="w6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="spe1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#555555;" edge="1" parent="1" source="sp1" target="sp2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="spe2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#555555;" edge="1" parent="1" source="sp2" target="sp3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="scrum" name="Scrum Team">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="TiffinTrail – Scrum Team" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F4E78;fontColor=#FFFFFF;fontStyle=1;fontSize=20;align=center;verticalAlign=middle;strokeColor=#163A5A;" vertex="1" parent="1">
+          <mxGeometry x="70" y="35" width="1460" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="sub" value="SPRINT 1 – SCRUM TEAM" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F4E78;fontColor=#FFFFFF;fontStyle=1;fontSize=20;align=center;verticalAlign=middle;strokeColor=#163A5A;" vertex="1" parent="1">
+          <mxGeometry x="270" y="140" width="1060" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" value="&lt;b&gt;PRODUCT OWNER&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:18px&#39;&gt;&lt;b&gt;Aarav Shah&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Sprint decision:&lt;/b&gt;&lt;br&gt;Selects the daily tiffin menu, meal filtering and customer registration features as Sprint 1 priorities." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=14;align=left;verticalAlign=middle;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="100" y="260" width="670" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="m2" value="&lt;b&gt;SCRUM MASTER&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:18px&#39;&gt;&lt;b&gt;Riya Mehta&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Sprint decision:&lt;/b&gt;&lt;br&gt;Decides the daily stand-up meeting schedule and helps remove development obstacles." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=14;align=left;verticalAlign=middle;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="830" y="260" width="670" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="m3" value="&lt;b&gt;DEVELOPMENT TEAM MEMBER 1&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:18px&#39;&gt;&lt;b&gt;Dev Patel&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Sprint decision:&lt;/b&gt;&lt;br&gt;Chooses the database structure required to store customer registration details." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=14;align=left;verticalAlign=middle;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="100" y="540" width="670" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="m4" value="&lt;b&gt;DEVELOPMENT TEAM MEMBER 2&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:18px&#39;&gt;&lt;b&gt;Neha Joshi&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Sprint decision:&lt;/b&gt;&lt;br&gt;Chooses the user interface design for the daily tiffin menu and price filter." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=14;align=left;verticalAlign=middle;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="830" y="540" width="670" height="220" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

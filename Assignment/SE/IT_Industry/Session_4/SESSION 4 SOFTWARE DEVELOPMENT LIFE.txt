@@ -1,0 +1,165 @@
+SESSION 4: SOFTWARE DEVELOPMENT LIFECYCLE (SDLC)
+
+Project Name: TiffinTrail – Tiffin Booking App
+
+==================================================
+QUESTION 1:
+Create 'tiffin_board.drawio' in Draw.io with a Kanban board of three columns named To Do, In Progress and Done, holding eight user stories for your tiffin app written as 'As a ..., I want ... so that ...', with five in To Do, two in In Progress and one in Done.
+
+ANSWER 1:
+
+Create a new Draw.io diagram and save it as tiffin_board.drawio.
+
+Kanban Board – TiffinTrail
+
+TO DO (5 User Stories)
+
+1. As a customer, I want to view the daily tiffin menu so that I can choose my favourite meal.
+
+2. As a customer, I want to filter meals by price so that I can find tiffins within my budget.
+
+3. As a customer, I want to schedule a delivery slot so that I can receive my food at the right time.
+
+4. As a customer, I want to save my delivery address so that I do not need to enter it every time.
+
+5. As a customer, I want to give meal ratings so that other customers can read my feedback.
+
+IN PROGRESS (2 User Stories)
+
+6. As a customer, I want to book a tiffin online so that I can order food without visiting the kitchen.
+
+7. As a customer, I want to track my order so that I know when my tiffin will arrive.
+
+DONE (1 User Story)
+
+8. As a customer, I want to register an account so that I can securely manage my tiffin bookings.
+
+==================================================
+QUESTION 2:
+Add a page named 'SDLC Map' to 'tiffin_board.drawio' that takes one story from your board and places it in six boxes joined by arrows: Requirement, Design, Development, Testing, Deployment and Maintenance, each with one concrete activity for that story.
+
+ANSWER 2:
+
+Select this user story:
+
+"As a customer, I want to book a tiffin online so that I can order food without visiting the kitchen."
+
+Create a new Draw.io page named SDLC Map.
+
+Connect these six boxes using arrows:
+
+1. REQUIREMENT
+Collect customer requirements for selecting meals, entering quantity and choosing delivery slots.
+
+2. DESIGN
+Create a booking form with meal selection, quantity options and delivery time selection.
+
+3. DEVELOPMENT
+Develop the tiffin booking form and connect it with the backend database.
+
+4. TESTING
+Test meal selection, order quantity, price calculation and delivery slot validation.
+
+5. DEPLOYMENT
+Publish the completed tiffin booking feature on the TiffinTrail application.
+
+6. MAINTENANCE
+Fix booking errors and update the booking feature when customer requirements change.
+
+Flow:
+Requirement → Design → Development → Testing → Deployment → Maintenance
+
+==================================================
+QUESTION 3:
+Add a page named 'Method Choice' that plans your eight stories twice: once as Waterfall (the six phases in one straight line) and once as Agile (three one-week sprints, with the stories divided among them).
+
+ANSWER 3:
+
+Create a new Draw.io page named Method Choice.
+
+A. WATERFALL MODEL
+
+Show these six phases in one straight line:
+
+1. Requirement – Collect all eight tiffin app user stories.
+2. Design – Prepare the application layout and database structure.
+3. Development – Develop all eight app features.
+4. Testing – Test all features and fix errors.
+5. Deployment – Launch the TiffinTrail application.
+6. Maintenance – Update the application and fix future issues.
+
+B. AGILE MODEL
+
+Divide all eight user stories into exactly three one-week sprints.
+
+SPRINT 1 – WEEK 1
+
+1. View Daily Tiffin Menu.
+2. Filter Meals by Price.
+3. Register Customer Account.
+
+SPRINT 2 – WEEK 2
+
+4. Schedule Delivery Slot.
+5. Save Delivery Address.
+6. Book Tiffin Online.
+
+SPRINT 3 – WEEK 3
+
+7. Track Tiffin Order.
+8. Give Meal Ratings.
+
+Agile Plan:
+Sprint 1 → Sprint 2 → Sprint 3
+
+Each sprint includes planning, development, testing and review of its selected features.
+
+==================================================
+QUESTION 4:
+Finish the file by adding a page named 'Scrum Team' that shows the people for your Sprint 1: a Product Owner, a Scrum Master and a Development Team of two, each with a fictional name and the one decision they make during the sprint.
+
+ANSWER 4:
+
+Create a new Draw.io page named Scrum Team.
+
+SPRINT 1 – SCRUM TEAM
+
+1. PRODUCT OWNER
+
+Name: Aarav Shah
+
+Decision: Selects the daily tiffin menu, meal filtering and customer registration features as Sprint 1 priorities.
+
+2. SCRUM MASTER
+
+Name: Riya Mehta
+
+Decision: Decides the daily stand-up meeting schedule and helps remove development obstacles.
+
+3. DEVELOPMENT TEAM MEMBER 1
+
+Name: Dev Patel
+
+Decision: Chooses the database structure required to store customer registration details.
+
+4. DEVELOPMENT TEAM MEMBER 2
+
+Name: Neha Joshi
+
+Decision: Chooses the user interface design for the daily tiffin menu and price filter.
+
+==================================================
+END OF SESSION 4
+
+FILE TO SUBMIT:
+
+1. tiffin_board.drawio
+
+Draw.io File Pages:
+
+Page 1: Kanban Board
+Page 2: SDLC Map
+Page 3: Method Choice
+Page 4: Scrum Team
+
+Project Name: TiffinTrail – Tiffin Booking App
