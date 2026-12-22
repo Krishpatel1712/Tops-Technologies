@@ -1,0 +1,23 @@
+PARKING FEE DEBUGGING REPORT
+
+BEFORE FIX:
+
+Vehicle Type: F
+Parked Hours: 3
+Expected Fee: Rs.60
+
+Actual Fee: Rs.90
+
+LOGIC ERROR FOUND:
+First hour was charged.
+
+RUNTIME ERROR:
+scanf was missing the & operator.
+
+AFTER FIX:
+
+Vehicle Type: F
+Parked Hours: 3
+Parking Fee: Rs.60
+
+Both errors fixed successfully.

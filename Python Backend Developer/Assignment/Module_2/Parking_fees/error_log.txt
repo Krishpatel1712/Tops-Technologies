@@ -1,0 +1,20 @@
+﻿gcc : parking_fee_bugs.c: In function 'main':
+At line:1 char:1
++ gcc -Wall parking_fee_bugs.c -o parking_fee_bugs.exe 2> error_log.txt
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (parking_fee_bugs.c: In function 'main'::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+parking_fee_bugs.c:8:5: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'printf'
+    8 |     printf("Enter vehicle type (T/F): ");
+      |     ^~~~~~
+parking_fee_bugs.c:14:9: error: 'hours' undeclared (first use in this function)
+   14 |     if (hours < 1) {
+      |         ^~~~~
+parking_fee_bugs.c:14:9: note: each undeclared identifier is reported only once for each function it appears in
+parking_fee_bugs.c:20:9: error: 'r' undeclared (first use in this function)
+   20 |         r = 10;
+      |         ^
+parking_fee_bugs.c:32:5: error: expected declaration or statement at end of input
+   32 |     return 0;
+      |     ^~~~~~
