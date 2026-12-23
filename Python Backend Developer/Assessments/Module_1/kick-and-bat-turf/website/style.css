@@ -1,0 +1,41 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: #18231d; font-family: Arial, Helvetica, sans-serif; }
+.site-nav { background: #10251b; }
+.navbar-brand span { color: #f4b52b; }
+.nav-link { font-weight: 600; }
+.hero { color: #fff; background: linear-gradient(120deg, rgba(9,30,20,.96), rgba(13,65,42,.88)), url("images/turf.jpg") center/cover; }
+.min-vh-50 { min-height: 430px; }
+.eyebrow { color: #c48a0b; letter-spacing: 2px; font-size: .78rem; font-weight: 800; }
+.hero h1 { font-size: clamp(2.7rem, 7vw, 5rem); line-height: 1.02; font-weight: 900; }
+.hero h1 span { color: #f5b82e; }
+.hero .lead { max-width: 580px; color: #e2eee7; }
+.hero-panel { padding: 2.5rem 1.5rem; text-align: center; border: 1px solid rgba(255,255,255,.3); border-radius: 22px; background: rgba(255,255,255,.09); backdrop-filter: blur(5px); }
+.hero-panel h2 { font-weight: 900; letter-spacing: 3px; }
+.ball { font-size: 5rem; margin-bottom: 1rem; }
+.section-pad { padding: 5rem 0; }
+.section-heading h2 { font-size: clamp(2rem, 4vw, 3rem); font-weight: 850; color: #10251b; }
+.section-heading > p:last-child { color: #66736b; }
+.rate-card { padding: 2rem 1.5rem; border: 1px solid #dce5de; border-radius: 18px; text-align: center; background: #fff; box-shadow: 0 10px 28px rgba(16,37,27,.06); }
+.rate-card.featured { border: 2px solid #e5a91d; background: #fffaf0; }
+.rate-icon { font-size: 2rem; }
+.rate-card h3 { margin-top: .8rem; font-weight: 800; }
+.price { margin: 1rem 0; font-size: 2rem; font-weight: 900; color: #14613b; }
+.price small { font-size: .9rem; font-weight: 500; color: #68756d; }
+.discount-note { color: #855c00; font-weight: 700; }
+.timings-section { background: #f3f7f4; }
+.timing-table { max-width: 850px; margin-inline: auto; background: #fff; }
+.timing-table thead th { color: #fff; background: #153c29; }
+.booking-box { padding: clamp(1.25rem, 4vw, 3rem); border-radius: 22px; border: 1px solid #e1e8e2; box-shadow: 0 14px 40px rgba(16,37,27,.08); }
+.form-label { font-weight: 700; }
+.form-control, .form-select { min-height: 48px; }
+.form-control:focus, .form-select:focus { border-color: #d79b13; box-shadow: 0 0 0 .2rem rgba(215,155,19,.15); }
+.footer { padding: 3rem 0; color: #eaf2ec; background: #10251b; }
+.footer h2 { color: #f5b82e; font-weight: 900; letter-spacing: 2px; }
+.footer small { display: block; margin-top: 1.5rem; color: #a9b9ae; }
+@media (max-width: 575.98px) {
+  .section-pad { padding: 3.5rem 0; }
+  .hero .container { padding-top: 3rem !important; padding-bottom: 3rem !important; }
+  .hero-panel { padding: 1.7rem 1rem; }
+  .booking-box { border-radius: 14px; }
+}
