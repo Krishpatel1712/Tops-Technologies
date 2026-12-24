@@ -1,0 +1,58 @@
+
+SESSION 14 - DEBUGGING RUN LOG
+
+File: parking_fee_bugs.c
+
+TEST INPUT:
+Vehicle Type: F
+Parked Hours: 3
+
+---------------------------------------
+BEFORE RUNTIME FIX
+---------------------------------------
+
+Compiler warning:
+format '%d' expects argument of type 'int *',
+but argument has type 'int'.
+
+Problem:
+Missing & in scanf.
+
+Runtime result:
+Program may crash or behave unexpectedly.
+
+---------------------------------------
+AFTER RUNTIME FIX
+---------------------------------------
+
+Input:
+F
+3
+
+Temporary Debug Output:
+DEBUG: Vehicle = F
+DEBUG: Hours = 3
+DEBUG: Fee = 90
+
+Output:
+Parking Fee: Rs. 90
+
+Problem:
+First hour was charged incorrectly.
+
+---------------------------------------
+AFTER LOGIC FIX
+---------------------------------------
+
+Input:
+F
+3
+
+Output:
+Parking Fee: Rs. 60
+
+RESULT:
+Runtime error fixed.
+Logic error fixed.
+Temporary debugging statements removed.
+---------------------------------------

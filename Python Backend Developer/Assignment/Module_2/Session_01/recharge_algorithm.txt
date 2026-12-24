@@ -1,42 +1,23 @@
-# Mobile Recharge Plan Selection Algorithm
+Mobile Recharge Plan Selection Algorithm
+=========================================
 
+Available plans (invented for this task):
+- Plan A: ₹199, validity 28 days, 1 GB/day
+- Plan B: ₹299, validity 28 days, 2 GB/day
+- Plan C: ₹499, validity 56 days, 3 GB/day
 
-1.  START.
+Numbered Algorithm
+------------------
+1. START the mobile recharge plan selection process.
+2. DISPLAY the three available plans with their price, validity, and daily data.
+3. INPUT the user's required daily data in GB and the number of days needed.
+4. SET the selected plan to "None".
+5. IF Plan A has at least the required daily data AND its validity is at least the required days, SET the selected plan to Plan A.
+6. ELSE, IF Plan B has at least the required daily data AND its validity is at least the required days, SET the selected plan to Plan B.
+7. ELSE, IF Plan C has at least the required daily data AND its validity is at least the required days, SET the selected plan to Plan C.
+8. ELSE, KEEP the selected plan as "None".
+9. IF the selected plan is not "None", DISPLAY its name, price, validity, and daily data.
+10. ELSE, DISPLAY "No available plan fits your requirements."
+11. END the process.
 
-2.  SET Plan A price = ₹199, validity = 28 days, data = 1.5 GB per day.
-
-3.  SET Plan B price = ₹299, validity = 28 days, data = 2.5 GB per day.
-
-4.  SET Plan C price = ₹399, validity = 56 days, data = 3 GB per day.
-
-5.  INPUT the user's daily data requirement.
-
-6.  INPUT the number of days required.
-
-7.  SET cheapest price = infinity.
-
-8.  SET selected plan = None.
-
-9.  IF Plan A data is sufficient AND Plan A validity is sufficient, THEN check Plan A price.
-
-10. IF Plan A price is less than cheapest price, THEN update cheapest price and selected plan to Plan A.
-
-11. ELSE continue to the next plan.
-
-12. IF Plan B data is sufficient AND Plan B validity is sufficient, THEN check Plan B price.
-
-13. IF Plan B price is less than cheapest price, THEN update cheapest price and selected plan to Plan B.
-
-14. ELSE continue to the next plan.
-
-15. IF Plan C data is sufficient AND Plan C validity is sufficient, THEN check Plan C price.
-
-16. IF Plan C price is less than cheapest price, THEN update cheapest price and selected plan to Plan C.
-
-17. ELSE continue to the result.
-
-18. IF selected plan is None, THEN DISPLAY "No suitable plan available."
-
-19. ELSE DISPLAY the selected plan, its price, validity, and daily data.
-
-20. END.
+Note: The plans are checked from lowest price to highest price. Therefore, the first plan that fits is the cheapest suitable plan.

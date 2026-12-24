@@ -1,0 +1,38 @@
+Recharge Plan Selection - Trace
+================================
+
+Plan details used:
+- Plan A: ₹199, 28 days, 1 GB/day
+- Plan B: ₹299, 28 days, 2 GB/day
+- Plan C: ₹499, 56 days, 3 GB/day
+
+Case 1: Daily data need = 1.5 GB; days needed = 28
+Visited flowchart boxes, in order:
+1. Start
+2. Display Available Plans
+3. Input Daily Data and Days Needed
+4. Set Selected Plan to None
+5. Is Plan A Suitable?
+6. Is Plan B Suitable?
+7. Set Selected Plan to Plan B
+8. Is a Plan Selected?
+9. Display Selected Plan
+10. End
+
+Result: Plan B (₹299, 28 days, 2 GB/day) is the cheapest plan that fits.
+
+Case 2: Daily data need = 10 GB; days needed = 28
+Visited flowchart boxes, in order:
+1. Start
+2. Display Available Plans
+3. Input Daily Data and Days Needed
+4. Set Selected Plan to None
+5. Is Plan A Suitable?
+6. Is Plan B Suitable?
+7. Is Plan C Suitable?
+8. Keep Selected Plan as None
+9. Is a Plan Selected?
+10. Display No Suitable Plan
+11. End
+
+Result: No available plan fits the requirements.

@@ -1,0 +1,34 @@
+
+SESSION 14 - COMPILE ERROR LOG
+
+File: parking_fee_bugs.c
+
+Compile command:
+gcc -Wall parking_fee_bugs.c -o parking_fee_bugs
+
+ERROR 1:
+Line 8
+error: expected ',' or ';' before 'printf'
+
+Reason:
+Missing semicolon after int fee = 0
+
+ERROR 2:
+Line 15
+error: 'vehicle_typ' undeclared
+
+Reason:
+Variable name is misspelt.
+Correct name: vehicle_type
+
+ERROR 3:
+Line 27
+error: expected declaration or statement at end of input
+
+Reason:
+Missing closing brace for main().
+
+FIXES:
+1. Added semicolon after int fee = 0;
+2. Changed vehicle_typ to vehicle_type.
+3. Added the missing closing brace.
